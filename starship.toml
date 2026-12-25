@@ -21,8 +21,8 @@ aliases = { "corpuser034g" = "matchai" }
 
 [hostname]
 ssh_only = false
-format = '[$ssh_symbol](bold blue)@[$hostname](bold #E95420) '
-trim_at = '.companyname.com'
+format = '[$ssh_symbol](bold blue)@[$hostname](bold #0A84FF) '
+trim_at = '.'
 disabled = false
 
 [os.symbols]
